@@ -7077,7 +7077,7 @@
     "chp": "No",
     "primaryFuel": "Wind",
     "secondaryFuel": "",
-    "installedCapacity": 260,
+    "installedCapacity": 1200,
     "gridConnectionType": "HV",
     "country": "England",
     "region": "Yorkshire and the Humber",
@@ -7094,6 +7094,34 @@
       "T_DBBWO-3",
       "T_DBBWO-4",
       "T_DBBWO-5",
+      ""
+    ]
+  },
+  {
+    "companyName": "SSE Group and Equinor",
+    "siteName": "Dogger Bank C",
+    "technology": "Wind",
+    "type": "Offshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 1200,
+    "gridConnectionType": "HV",
+    "country": "England",
+    "region": "Yorkshire and the Humber",
+    "postcode": "HU17 0ZQ",
+    "osReference": "OV 62720 59765",
+    "Easting": 562720,
+    "Northing": 559765,
+    "yearCommissioned": 2026,
+    "lon": 2.49,
+    "lat": 55.02,
+    "bmus": [
+      "T_DBCWO-1",
+      "T_DBCWO-2",
+      "T_DBCWO-3",
+      "T_DBCWO-4",
+      "T_DBCWO-5",
       ""
     ]
   },
