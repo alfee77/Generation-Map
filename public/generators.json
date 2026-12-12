@@ -7070,6 +7070,27 @@
     "bmus": ["T_CUMHW-2", "", "", "", "", ""]
   },
   {
+    "companyName": "Sofia Offshore Wind Farm Ltd",
+    "siteName": "Sofia Offshore",
+    "technology": "Wind",
+    "type": "Offshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 1400,
+    "gridConnectionType": "HV",
+    "country": "England",
+    "region": "Yorkshire and the Humber",
+    "postcode": "",
+    "osReference": "",
+    "Easting": 0,
+    "Northing": 0,
+    "yearCommissioned": 2026,
+    "lon": 2.23,
+    "lat": 54.99,
+    "bmus": ["T_SOFOW-11", "T_SOFOW-12", "T_SOFOW-21", "T_SOFOW-22"]
+  },
+  {
     "companyName": "SSE Group and Equinor",
     "siteName": "Dogger Bank B",
     "technology": "Wind",
