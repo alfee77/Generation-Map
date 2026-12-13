@@ -7119,6 +7119,27 @@
     ]
   },
   {
+    "companyName": "Kincardine Offshore Windfarm Limited",
+    "siteName": "Kincardine Offshore Windfarm",
+    "technology": "Wind",
+    "type": "Offshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 50,
+    "gridConnectionType": "HV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "postcode": "",
+    "osReference": "",
+    "Easting": 0,
+    "Northing": 0,
+    "yearCommissioned": 2018,
+    "lon": -1.86,
+    "lat": 57.0,
+    "bmus": ["E_KINCW-1", "", "", "", "", ""]
+  },
+  {
     "companyName": "SSE Group and Equinor",
     "siteName": "Dogger Bank C",
     "technology": "Wind",
