@@ -4,9 +4,9 @@ let chartArray = [];
 let chartCanvas;
 
 /**
- * getGenerators() gets all generators from the generators.json file. It then collates all the BMUs from the json file, and formulates a string to seed the
- * request to the Elexon API to get all Physical Notifications (PNs) for each BMU. It then embeds the PNs for that
- * given BMU for the 24 hours up to the current settlement period
+ * getGenerators() gets all generators from the generators.json file. It then collates all the BMUs from the json file,
+ * and formulates a string to seed the request to the Elexon API to get all Physical Notifications (PNs) for each BMU.
+ * It then embeds the PNs for that given BMU for the 24 hours up to the current settlement period
  *
  * @return generators
  */
@@ -99,8 +99,12 @@ async function getPNs(bmusToChase) {
 
   let response = await fetch(
     new Request(
-      `https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=${yyyymmdd_dateFrom}&to=${yyyymmdd_dateTo}&settlementPeriodFrom=${settlementPeriodFrom}&settlementPeriodTo=${settlementPeriodTo}${bmusToChase}`
-    )
+      `https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=${yyyymmdd_dateFrom}&to=${yyyymmdd_dateTo}&settlementPeriodFrom=${settlementPeriodFrom}&settlementPeriodTo=${settlementPeriodTo}${bmusToChase}`,
+    ),
+  );
+
+  console.log(
+    `https://data.elexon.co.uk/bmrs/api/v1/datasets/PN/stream?from=${yyyymmdd_dateFrom}&to=${yyyymmdd_dateTo}&settlementPeriodFrom=${settlementPeriodFrom}&settlementPeriodTo=${settlementPeriodTo}${bmusToChase}`,
   );
 
   let PNs = await response.json();
@@ -131,15 +135,14 @@ export function getGenInfo(clickEvent, theMap) {
   //find the entry in the generators array that matches the clicked feature
   let ind = generators.indexOf(
     generators.find(
-      (gen) => gen.siteName === clickEvent.features[0].properties.name
-    )
+      (gen) => gen.siteName === clickEvent.features[0].properties.name,
+    ),
   );
 
   //loop through the bmusObjArray for the generator and display the chart for each BMU
   if (generators[ind].bmusObjArray.length < 1) {
-    window.parent.document.getElementById(
-      "chart-header"
-    ).innerHTML = `<h4>${generators[ind].siteName} has no Balancing Mechanism Unit(s)</h4>`;
+    window.parent.document.getElementById("chart-header").innerHTML =
+      `<h4>${generators[ind].siteName} has no Balancing Mechanism Unit(s)</h4>`;
     description += `<p> No output recorded (no BMU)`;
   } else {
     description += `<p> Output: ${clickEvent.features[0].properties.totalOutput} MW </p>`;
@@ -172,9 +175,8 @@ export function getGenInfo(clickEvent, theMap) {
 }
 
 function displayChart(chartCanvas, genInd, bmuInd, dataPassedPNs) {
-  window.parent.document.getElementById(
-    "chart-header"
-  ).innerHTML = `<h4>${generators[genInd].siteName} Balancing Mechanism Unit(s)</h4>`;
+  window.parent.document.getElementById("chart-header").innerHTML =
+    `<h4>${generators[genInd].siteName} Balancing Mechanism Unit(s)</h4>`;
 
   //setup block
   const data = {
