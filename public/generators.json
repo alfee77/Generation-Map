@@ -6504,5 +6504,22 @@
     "lon": -1.268,
     "lat": 53.754,
     "bmus": ["T_MNFRB-1", "T_MNFRB-2", "T_MNFRB-3", "T_MNFRB-4", "", ""]
+  },
+  {
+    "companyName": "Inch Cape Offshore Limited (Red Rock Renewables / ESB)",
+    "siteName": "Inch Cape Offshore Wind Farm",
+    "technology": "Offshore Wind",
+    "type": "Wind",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 1080,
+    "gridConnectionType": "Transmission (National Grid - Cockenzie, East Lothian)",
+    "country": "Scotland",
+    "region": "Angus (Offshore, North Sea)",
+    "yearCommissioned": 2027,
+    "lon": -2.200005,
+    "lat": 56.499995,
+    "bmus": ["T_INCWO-1", "T_INCWO-2", "T_INCWO-3", "T_INCWO-4", "", ""]
   }
 ]

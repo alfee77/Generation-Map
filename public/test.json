@@ -1,0 +1,91 @@
+[
+  {
+    "companyName": "Part of Drax Group",
+    "siteName": "Drax Power Station Biomass Units",
+    "technology": "Bioenergy",
+    "type": "Bioenergy",
+    "chp": "No",
+    "primaryFuel": "Biomass",
+    "secondaryFuel": "",
+    "installedCapacity": 2640,
+    "gridConnectionType": "HV",
+    "country": "England",
+    "region": "Yorkshire and the Humber",
+    "yearCommissioned": 2013,
+    "lon": -0.99,
+    "lat": 53.74,
+    "bmus": [
+      "T_DRAXX-1",
+      "T_DRAXX-2",
+      "T_DRAXX-3",
+      "T_DRAXX-4",
+      "T_DRAXX-5",
+      "T_DRAXX-6"
+    ]
+  },
+  {
+    "companyName": "RWE Npower",
+    "siteName": "Pembroke",
+    "technology": "Fossil Fuel",
+    "type": "CCGT",
+    "chp": "No",
+    "primaryFuel": "Natural Gas",
+    "secondaryFuel": "",
+    "installedCapacity": 2199,
+    "gridConnectionType": "HV",
+    "country": "Wales",
+    "region": "Wales",
+    "yearCommissioned": 2012,
+    "lon": -4.99,
+    "lat": 51.66,
+    "bmus": [
+      "T_PEMB-11",
+      "T_PEMB-21",
+      "T_PEMB-31",
+      "T_PEMB-41",
+      "T_PEMB-51",
+      ""
+    ]
+  },
+  {
+    "companyName": "RWE Npower",
+    "siteName": "Staythorpe",
+    "technology": "Fossil Fuel",
+    "type": "CCGT",
+    "chp": "No",
+    "primaryFuel": "Natural Gas",
+    "secondaryFuel": "",
+    "installedCapacity": 1828,
+    "gridConnectionType": "HV",
+    "country": "England",
+    "region": "East Midlands",
+    "yearCommissioned": 2010,
+    "lon": -0.87,
+    "lat": 53.05,
+    "bmus": ["T_STAY-1", "T_STAY-2", "T_STAY-3", "T_STAY-4", "", ""]
+  },
+  {
+    "companyName": "Engie Power",
+    "siteName": "Dinorwig Power Station",
+    "technology": "Pumped Hydro",
+    "type": "Pumped Hydro",
+    "chp": "No",
+    "primaryFuel": "Pumped hydro",
+    "secondaryFuel": "",
+    "installedCapacity": 1800,
+    "gridConnectionType": "HV",
+    "country": "Wales",
+    "region": "Wales",
+    "yearCommissioned": 1984,
+    "lon": -4.1,
+    "lat": 53.12,
+    "bmus": [
+      "T_DINO-1",
+      "T_DINO-2",
+      "T_DINO-3",
+      "T_DINO-4",
+      "T_DINO-5",
+      "T_DINO-6"
+    ]
+  }
+]
