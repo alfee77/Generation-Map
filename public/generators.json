@@ -4503,7 +4503,7 @@
     "yearCommissioned": 2007,
     "lon": -4.05,
     "lat": 55.22,
-    "bmus": ["", "", "", "", "", ""]
+    "bmus": ["E_WETHW-1", "", "", "", "", ""]
   },
   {
     "companyName": "SSE Group",
