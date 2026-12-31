@@ -455,8 +455,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2021,
-    "lon": -2.72,
-    "lat": 58.19,
+    "lon": -2.7,
+    "lat": 58.16,
     "bmus": ["T_MOWEO-1", "T_MOWEO-2", "T_MOWEO-3", "", "", ""]
   },
   {
@@ -472,7 +472,7 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2021,
-    "lon": -3.01,
+    "lon": -2.98,
     "lat": 58.1,
     "bmus": ["T_MOWWO-1", "T_MOWWO-2", "T_MOWWO-3", "T_MOWWO-4", "", ""]
   },
