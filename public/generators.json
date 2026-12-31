@@ -693,7 +693,7 @@
     "country": "England",
     "region": "East of England",
     "yearCommissioned": 1993,
-    "lon": 0,
+    "lon": 0.01,
     "lat": 51.77,
     "bmus": ["T_RYHPS-1", "", "", "", "", ""]
   },
@@ -2971,8 +2971,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2023,
-    "lon": 0,
-    "lat": 0,
+    "lon": -3.91,
+    "lat": 55.58,
     "bmus": ["T_DALQW-1", "", "", "", "", ""]
   },
   {
@@ -3175,8 +3175,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2015,
-    "lon": 0,
-    "lat": 0,
+    "lon": -3.9,
+    "lat": 55.31,
     "bmus": ["T_TWSHW-1", "", "", "", "", ""]
   },
   {
@@ -3430,8 +3430,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2018,
-    "lon": 0,
-    "lat": 0,
+    "lon": -4.05,
+    "lat": 55.34,
     "bmus": ["T_SANQW-1", "", "", "", "", ""]
   },
   {
@@ -3464,8 +3464,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2020,
-    "lon": 0,
-    "lat": 0,
+    "lon": 55.1,
+    "lat": -3.11,
     "bmus": ["E_SWBKW-1", "", "", "", "", ""]
   },
   {
