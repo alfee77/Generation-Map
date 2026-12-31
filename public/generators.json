@@ -380,8 +380,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2022,
-    "lon": -1.93,
-    "lat": 56.64,
+    "lon": -1.74,
+    "lat": 56.61,
     "bmus": [
       "T_SGRWO-1",
       "T_SGRWO-2",
@@ -3515,8 +3515,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2017,
-    "lon": -1.69,
-    "lat": 57.5,
+    "lon": -1.36,
+    "lat": 57.48,
     "bmus": ["E_HYWDW-1", "", "", "", "", ""]
   },
   {
