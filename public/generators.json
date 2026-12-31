@@ -3464,8 +3464,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2020,
-    "lon": 55.1,
-    "lat": -3.11,
+    "lon": -3.11,
+    "lat": 55.1,
     "bmus": ["E_SWBKW-1", "", "", "", "", ""]
   },
   {
