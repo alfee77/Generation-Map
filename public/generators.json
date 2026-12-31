@@ -5771,13 +5771,13 @@
     "chp": "No",
     "primaryFuel": "Wind",
     "secondaryFuel": "",
-    "installedCapacity": 113.2,
+    "installedCapacity": 126,
     "gridConnectionType": "HV",
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2026,
-    "lon": 0,
-    "lat": 0,
+    "lon": -4.13,
+    "lat": 55.38,
     "bmus": ["T_CUMHW-2", "", "", "", "", ""]
   },
   {
