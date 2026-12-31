@@ -710,8 +710,8 @@
     "country": "England",
     "region": "East of England",
     "yearCommissioned": 2019,
-    "lon": 2.49,
-    "lat": 52.23,
+    "lon": 2.51,
+    "lat": 52.26,
     "bmus": ["T_EAAO-1", "T_EAAO-2", "", "", "", ""]
   },
   {
@@ -727,8 +727,8 @@
     "country": "England",
     "region": "South East",
     "yearCommissioned": 2013,
-    "lon": 1.5,
-    "lat": 51.62,
+    "lon": 1.48,
+    "lat": 51.64,
     "bmus": ["T_LARYW-1", "T_LARYW-2", "T_LARYW-3", "T_LARYW-4", "", ""]
   },
   {
@@ -1067,8 +1067,8 @@
     "country": "England",
     "region": "East of England",
     "yearCommissioned": 2017,
-    "lon": 1.6,
-    "lat": 52.2,
+    "lon": 2.05,
+    "lat": 51.93,
     "bmus": ["T_GANW-11", "T_GANW-22", "T_GANW-13", "T_GANW-24", "", ""]
   },
   {
@@ -1764,8 +1764,8 @@
     "country": "England",
     "region": "South East",
     "yearCommissioned": 2010,
-    "lon": 1.22,
-    "lat": 51.73,
+    "lon": 1.17,
+    "lat": 51.74,
     "bmus": ["T_GNFSW-1", "", "", "", "", ""]
   },
   {
