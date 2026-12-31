@@ -118,8 +118,8 @@
     "country": "England",
     "region": "East Midlands",
     "yearCommissioned": 2022,
-    "lon": 1.43,
-    "lat": 53.68,
+    "lon": 1.55,
+    "lat": 53.92,
     "bmus": ["T_HOWBO-1", "T_HOWBO-2", "T_HOWBO-3", "", "", ""]
   },
   {
@@ -254,8 +254,8 @@
     "country": "England",
     "region": "North East",
     "yearCommissioned": 2019,
-    "lon": 1.41,
-    "lat": 53.68,
+    "lon": 1.92,
+    "lat": 53.88,
     "bmus": ["T_HOWAO-1", "T_HOWAO-2", "T_HOWAO-3", "", "", ""]
   },
   {
@@ -795,8 +795,8 @@
     "country": "England",
     "region": "East of England",
     "yearCommissioned": 2018,
-    "lon": 0.59,
-    "lat": 53.14,
+    "lon": 0.84,
+    "lat": 53.28,
     "bmus": ["T_RCBKO-1", "T_RCBKO-2", "", "", "", ""]
   },
   {
@@ -982,8 +982,8 @@
     "country": "England",
     "region": "East of England",
     "yearCommissioned": 2017,
-    "lon": 0.61,
-    "lat": 53.12,
+    "lon": 1.38,
+    "lat": 53.26,
     "bmus": ["T_DDGNO-1", "T_DDGNO-2", "T_DDGNO-3", "T_DDGNO-4", "", ""]
   },
   {
@@ -1322,8 +1322,8 @@
     "country": "England",
     "region": "Yorkshire and the Humber",
     "yearCommissioned": 2015,
-    "lon": -0.06,
-    "lat": 53.58,
+    "lon": 0.3,
+    "lat": 53.65,
     "bmus": ["T_HMGTO-1", "T_HMGTO-2", "", "", "", ""]
   },
   {
