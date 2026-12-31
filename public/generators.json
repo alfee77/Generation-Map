@@ -5725,8 +5725,8 @@
     "country": "England",
     "region": "Yorkshire and the Humber",
     "yearCommissioned": 2025,
-    "lon": 0,
-    "lat": 0,
+    "lon": -0.41,
+    "lat": 53.99,
     "bmus": ["E_DFLDB-1", "", "", "", "", ""]
   },
   {
