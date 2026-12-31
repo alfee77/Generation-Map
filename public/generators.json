@@ -5629,7 +5629,7 @@
   },
   {
     "companyName": "EDF Energy",
-    "siteName": "NNG",
+    "siteName": "Neart na Gaoithe",
     "technology": "Wind",
     "type": "Offshore",
     "chp": "No",
@@ -5640,8 +5640,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2024,
-    "lon": -2.32,
-    "lat": 56.274,
+    "lon": -2.26,
+    "lat": 56.28,
     "bmus": ["T_NNGAO-1", "T_NNGAO-2", "", "", "", ""]
   },
   {
@@ -6518,8 +6518,8 @@
     "country": "Scotland",
     "region": "Angus (Offshore, North Sea)",
     "yearCommissioned": 2027,
-    "lon": -2.200005,
-    "lat": 56.499995,
+    "lon": -2.23,
+    "lat": 56.5,
     "bmus": ["T_INCWO-1", "T_INCWO-2", "T_INCWO-3", "T_INCWO-4", "", ""]
   }
 ]
