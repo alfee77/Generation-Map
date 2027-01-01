@@ -2274,8 +2274,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2014,
-    "lon": -3.57,
-    "lat": 57.49,
+    "lon": -3.53,
+    "lat": 57.48,
     "bmus": ["E_BRYBW-1", "", "", "", "", ""]
   },
   {
@@ -2702,6 +2702,23 @@
     "lon": -3.34,
     "lat": 57.62,
     "bmus": ["E_HLTWW-1", "", "", "", "", ""]
+  },
+  {
+    "companyName": "Muirden Energy",
+    "siteName": "Hill of Glaschyle Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 27.6,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2017,
+    "lon": -3.61,
+    "lat": 57.51,
+    "bmus": ["E_HLGLW-1", "", "", "", "", ""]
   },
   {
     "companyName": "Venitent Energy Services",
