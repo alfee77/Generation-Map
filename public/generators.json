@@ -2699,8 +2699,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2012,
-    "lon": -3.34,
-    "lat": 57.62,
+    "lon": -3.07,
+    "lat": 57.51,
     "bmus": ["E_HLTWW-1", "", "", "", "", ""]
   },
   {
@@ -3243,8 +3243,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2015,
-    "lon": -2.86,
-    "lat": 57.45,
+    "lon": -2.96,
+    "lat": 57.37,
     "bmus": ["", "", "", "", "", ""]
   },
   {
