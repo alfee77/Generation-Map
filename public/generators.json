@@ -1084,7 +1084,7 @@
     "country": "England",
     "region": "North West",
     "yearCommissioned": 2017,
-    "lon": -3.73,
+    "lon": -3.74,
     "lat": 54.09,
     "bmus": ["T_WLNYO-3", "", "", "", "", ""]
   },
@@ -1101,8 +1101,8 @@
     "country": "England",
     "region": "North West",
     "yearCommissioned": 2018,
-    "lon": -3.22,
-    "lat": 54.07,
+    "lon": -3.74,
+    "lat": 54.04,
     "bmus": ["T_WLNYO-4", "", "", "", "", ""]
   },
   {
@@ -1424,8 +1424,8 @@
     "country": "England",
     "region": "North West",
     "yearCommissioned": 2011,
-    "lon": -3.58,
-    "lat": 54.08,
+    "lon": -3.52,
+    "lat": 54.04,
     "bmus": ["T_WLNYW-1", "", "", "", "", ""]
   },
   {
@@ -1441,7 +1441,7 @@
     "country": "England",
     "region": "North West",
     "yearCommissioned": 2012,
-    "lon": -3.6,
+    "lon": -3.61,
     "lat": 54.08,
     "bmus": ["T_WLNYO-2", "", "", "", "", ""]
   },
