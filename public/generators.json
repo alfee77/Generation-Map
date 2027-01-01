@@ -6521,5 +6521,22 @@
     "lon": -2.23,
     "lat": 56.5,
     "bmus": ["T_INCWO-1", "T_INCWO-2", "T_INCWO-3", "T_INCWO-4", "", ""]
+  },
+  {
+    "companyName": "ScottishPower Renewables and Masdar",
+    "siteName": "East Anglia Three",
+    "technology": "Wind",
+    "type": "Offshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 1400,
+    "gridConnectionType": "HVDC",
+    "country": "England",
+    "region": "East of England",
+    "yearCommissioned": 2026,
+    "lon": 2.855,
+    "lat": 52.668,
+    "bmus": ["T_EACWO-1", "", "", "", "", ""]
   }
 ]
