@@ -6572,5 +6572,22 @@
     "lon": -2.4,
     "lat": 56.84,
     "bmus": ["E_TULWW-1", "", "", "", "", ""]
+  },
+  {
+    "companyName": "Muirden Energy",
+    "siteName": "Brownieleys Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 7.05,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2017,
+    "lon": -2.37,
+    "lat": 56.85,
+    "bmus": ["E_BRNLW-1", "", "", "", "", ""]
   }
 ]
