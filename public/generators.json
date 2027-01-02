@@ -6640,5 +6640,22 @@
     "lon": -3.63,
     "lat": 55.81,
     "bmus": ["", "", "", "", "", ""]
+  },
+  {
+    "companyName": "BlackRock",
+    "siteName": "Tormywheel Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 30.75,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2017,
+    "lon": -3.67,
+    "lat": 55.8,
+    "bmus": ["", "", "", "", "", ""]
   }
 ]
