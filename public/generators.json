@@ -1663,7 +1663,7 @@
     "region": "Scotland",
     "yearCommissioned": 2005,
     "lon": -3.74,
-    "lat": 55.77,
+    "lat": 55.79,
     "bmus": ["T_BLLA-1", "", "", "", "", ""]
   },
   {
@@ -2410,8 +2410,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2016,
-    "lon": -3.76,
-    "lat": 55.76,
+    "lon": -3.77,
+    "lat": 55.77,
     "bmus": ["T_BLLA-2", "", "", "", "", ""]
   },
   {
@@ -4314,8 +4314,8 @@
     "country": "Scotland",
     "region": "Scotland",
     "yearCommissioned": 2017,
-    "lon": -5.48,
-    "lat": 55.68,
+    "lon": -5.52,
+    "lat": 55.67,
     "bmus": ["T_COUWW-1", "", "", "", "", ""]
   },
   {
