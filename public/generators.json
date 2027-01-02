@@ -6555,5 +6555,22 @@
     "lon": 2.855,
     "lat": 52.668,
     "bmus": ["T_EACWO-1", "", "", "", "", ""]
+  },
+  {
+    "companyName": "Eneco",
+    "siteName": "Tullo Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 17.5,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2010,
+    "lon": -2.4,
+    "lat": 56.84,
+    "bmus": ["E_TULWW-1", "", "", "", "", ""]
   }
 ]
