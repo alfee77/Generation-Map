@@ -6606,5 +6606,39 @@
     "lon": -3.87,
     "lat": 56.57,
     "bmus": ["", "", "", "", "", ""]
+  },
+  {
+    "companyName": "OnPath Energy",
+    "siteName": "Pates Hill Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 14,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2010,
+    "lon": -3.6,
+    "lat": 55.81,
+    "bmus": ["", "", "", "", "", ""]
+  },
+  {
+    "companyName": "Capital Dynamics",
+    "siteName": "Longhill Burn Wind Farm (GB)",
+    "technology": "Wind",
+    "type": "Onshore",
+    "chp": "No",
+    "primaryFuel": "Wind",
+    "secondaryFuel": "",
+    "installedCapacity": 45.6,
+    "gridConnectionType": "LV",
+    "country": "Scotland",
+    "region": "Scotland",
+    "yearCommissioned": 2023,
+    "lon": -3.63,
+    "lat": 55.81,
+    "bmus": ["", "", "", "", "", ""]
   }
 ]
